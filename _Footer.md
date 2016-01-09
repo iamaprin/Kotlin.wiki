@@ -1,1 +1,1 @@
-_Translation by iamaprin_
+_Translation by iamaprin._
