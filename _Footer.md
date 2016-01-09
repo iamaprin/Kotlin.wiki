@@ -1,1 +1,1 @@
-_Translated by iamaprin. Please contact me if you want to use it, though it's free._
+_Translated by iamaprin. Not for profitable use._
