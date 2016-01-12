@@ -66,8 +66,6 @@ var setterWithAnnotation: Any?
 ```
   
 **后备字段（Backing Fields）**  
-Kotlin中的类没有字段。但是，有的时候
+Kotlin中的类没有字段。但是，有的时候在使用自定义存取器的时候很有必要用到后备字段。为了这些目的，Kotlin使用**field**修饰符提供一个可以被存取的自动后备字段。
   
   
-  
-**已经找到中文翻译，it's done!**
